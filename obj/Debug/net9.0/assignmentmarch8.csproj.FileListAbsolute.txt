@@ -1,0 +1,14 @@
+C:\Users\USER\RiderProjects\assignmentmarch8\obj\Debug\net9.0\assignmentmarch8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\RiderProjects\assignmentmarch8\obj\Debug\net9.0\assignmentmarch8.AssemblyInfoInputs.cache
+C:\Users\USER\RiderProjects\assignmentmarch8\obj\Debug\net9.0\assignmentmarch8.AssemblyInfo.cs
+C:\Users\USER\RiderProjects\assignmentmarch8\obj\Debug\net9.0\assignmentmarch8.csproj.CoreCompileInputs.cache
+C:\Users\USER\RiderProjects\assignmentmarch8\bin\Debug\net9.0\assignmentmarch8.exe
+C:\Users\USER\RiderProjects\assignmentmarch8\bin\Debug\net9.0\assignmentmarch8.deps.json
+C:\Users\USER\RiderProjects\assignmentmarch8\bin\Debug\net9.0\assignmentmarch8.runtimeconfig.json
+C:\Users\USER\RiderProjects\assignmentmarch8\bin\Debug\net9.0\assignmentmarch8.dll
+C:\Users\USER\RiderProjects\assignmentmarch8\bin\Debug\net9.0\assignmentmarch8.pdb
+C:\Users\USER\RiderProjects\assignmentmarch8\obj\Debug\net9.0\assignmentmarch8.dll
+C:\Users\USER\RiderProjects\assignmentmarch8\obj\Debug\net9.0\refint\assignmentmarch8.dll
+C:\Users\USER\RiderProjects\assignmentmarch8\obj\Debug\net9.0\assignmentmarch8.pdb
+C:\Users\USER\RiderProjects\assignmentmarch8\obj\Debug\net9.0\assignmentmarch8.genruntimeconfig.cache
+C:\Users\USER\RiderProjects\assignmentmarch8\obj\Debug\net9.0\ref\assignmentmarch8.dll
